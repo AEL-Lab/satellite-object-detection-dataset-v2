@@ -5,5 +5,8 @@ In this SODv2 dataset, we have modeled a dynamic solar system with accurate cele
 Wenxuan Zhang and Peng Hu <br>
 AEL Lab, Dept. of Electrical and Computer Engineering, University of Manitoba, Canada
 
+# Related Publications:
+Wenxuan Zhang and Peng Hu, "Toward Onboard AI-Enabled Solutions to Space Object Detection for Space Sustainability," in Proc. of the 18th International Conference on Space Operations (SpaceOps 2025), 26-30 May 2025, Montreal, Canada. [arXiv:2505.01650](https://www.arxiv.org/pdf/2505.01650)
+
 # License:
 This dataset is licensed under Creative Commons Attribution 4.0 International (CC BY 4.0) https://creativecommons.org/licenses/by/4.0/
