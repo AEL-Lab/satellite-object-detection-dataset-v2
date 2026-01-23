@@ -7,8 +7,8 @@ AEL Lab, Dept. of Electrical and Computer Engineering, University of Manitoba, C
 
 # Related Publications:
 Please cite the following papers when using the dataset:
-- Wenxuan Zhang and Peng Hu, "Toward Onboard AI-Enabled Solutions to Space Object Detection for Space Sustainability," in Proc. of the 18th International Conference on Space Operations (SpaceOps 2025), 26-30 May 2025, Montreal, Canada. [arXiv:2505.01650](https://www.arxiv.org/pdf/2505.01650)
-- Wenxuan Zhang and Peng Hu, "An Edge AI Solution for Space Object Detection," in Proc. of the 2025 IEEE Canadian Conference on Electrical and Computer Engineering (CCECE), Vancouver, BC, Canada, 26-29 May, 2025. [arXiv link](https://doi.org/10.48550/arXiv.2505.13468)
+- Wenxuan Zhang and Peng Hu, "Toward Onboard AI-Enabled Solutions to Space Object Detection for Space Sustainability," in Proc. of the 18th International Conference on Space Operations (SpaceOps 2025), 26-30 May 2025, Montreal, Canada. [arXiv:2505.01650](https://www.arxiv.org/pdf/2505.01650) 
+- Wenxuan Zhang and Peng Hu, "An Edge AI Solution for Space Object Detection," in Proc. of the 2025 IEEE Canadian Conference on Electrical and Computer Engineering (CCECE), Vancouver, BC, Canada, 26-29 May, 2025. [arXiv:2505.13468](https://doi.org/10.48550/arXiv.2505.13468) 
 
 # License:
 This dataset is licensed under Creative Commons Attribution 4.0 International (CC BY 4.0) https://creativecommons.org/licenses/by/4.0/
